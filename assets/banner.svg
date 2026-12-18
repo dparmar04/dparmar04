@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.07" />
+    </pattern>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="1" stop-color="#A78BFA" />
+    </linearGradient>
+    <filter id="blob" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="78" />
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="0" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#08090D" />
+    <ellipse cx="960" cy="30" rx="300" ry="190" fill="url(#g1)" opacity="0.30" filter="url(#blob)" />
+    <ellipse cx="100" cy="310" rx="300" ry="170" fill="url(#g2)" opacity="0.22" filter="url(#blob)" />
+    <rect width="1200" height="300" fill="url(#dots)" />
+
+    <!-- Figma-style selection frame -->
+    <text x="62" y="34" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#71717A">Profile / README</text>
+    <rect x="56" y="46" width="744" height="232" fill="#0D99FF" fill-opacity="0.03" stroke="#0D99FF" stroke-width="1.5" />
+    <rect x="52" y="42" width="8" height="8" fill="#ffffff" stroke="#0D99FF" stroke-width="1.5" />
+    <rect x="796" y="42" width="8" height="8" fill="#ffffff" stroke="#0D99FF" stroke-width="1.5" />
+    <rect x="52" y="274" width="8" height="8" fill="#ffffff" stroke="#0D99FF" stroke-width="1.5" />
+    <rect x="796" y="274" width="8" height="8" fill="#ffffff" stroke="#0D99FF" stroke-width="1.5" />
+
+    <text x="84" y="86" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12.5" letter-spacing="3" fill="#67E8F9">FOUNDER-MINDED PRODUCT ENGINEER</text>
+    <text x="80" y="170" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="74" font-weight="800" letter-spacing="-2.5" fill="#FFFFFF">Dhruv Parmar</text>
+    <text x="84" y="212" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" fill="#D4D4D8">I turn messy problems into products people actually use.</text>
+
+    <!-- Chips -->
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#E4E4E7">
+      <rect x="84" y="236" width="104" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" />
+      <text x="136" y="256" text-anchor="middle">AI products</text>
+      <rect x="198" y="236" width="98" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" />
+      <text x="247" y="256" text-anchor="middle">full-stack</text>
+      <rect x="306" y="236" width="92" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" />
+      <text x="352" y="256" text-anchor="middle">interface</text>
+      <rect x="408" y="236" width="128" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" />
+      <text x="472" y="256" text-anchor="middle">system design</text>
+    </g>
+
+    <!-- Bento cards -->
+    <g filter="url(#soft)">
+      <rect x="856" y="70" width="288" height="84" rx="16" fill="#0F1117" stroke="#ffffff" stroke-opacity="0.10" />
+    </g>
+    <circle cx="880" cy="96" r="5" fill="#34D399" />
+    <text x="894" y="100" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A1A1AA">BUILDING IN STEALTH</text>
+    <text x="878" y="133" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">AI product for creators</text>
+    <text x="1118" y="133" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16" fill="#71717A">↗</text>
+
+    <g filter="url(#soft)">
+      <rect x="856" y="166" width="288" height="84" rx="16" fill="#0F1117" stroke="#ffffff" stroke-opacity="0.10" />
+    </g>
+    <circle cx="880" cy="192" r="5" fill="#22D3EE" />
+    <text x="894" y="196" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A1A1AA">OPEN SOURCE · WIP</text>
+    <text x="878" y="229" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">DevReview</text>
+    <text x="1118" y="229" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="16" fill="#71717A">↗</text>
+
+    <!-- Multiplayer cursors -->
+    <g transform="translate(1084, 32)" filter="url(#soft)">
+      <path d="M0 0 L0 17 L4.6 12.6 L8 19.5 L11 18.2 L7.6 11.5 L13.5 11.5 Z" fill="#F472B6" />
+      <rect x="14" y="-9" width="42" height="21" rx="6" fill="#F472B6" />
+      <text x="35" y="6" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#08090D">you</text>
+    </g>
+    <g transform="translate(618, 252)" filter="url(#soft)">
+      <path d="M0 0 L0 17 L4.6 12.6 L8 19.5 L11 18.2 L7.6 11.5 L13.5 11.5 Z" fill="#22D3EE" />
+      <rect x="14" y="-9" width="48" height="21" rx="6" fill="#22D3EE" />
+      <text x="38" y="6" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#08090D">dhruv</text>
+    </g>
+  </g>
+</svg>

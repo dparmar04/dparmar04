@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none">
+  <defs>
+    <pattern id="fdots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.07" />
+    </pattern>
+    <linearGradient id="fg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" />
+      <stop offset="0.55" stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0" />
+    </linearGradient>
+    <filter id="fblob" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70" />
+    </filter>
+    <filter id="fsoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="200" fill="#08090D" />
+  <ellipse cx="160" cy="200" rx="260" ry="130" fill="url(#fg1)" opacity="0.20" filter="url(#fblob)" />
+  <ellipse cx="1040" cy="20" rx="240" ry="120" fill="url(#fg1)" opacity="0.18" filter="url(#fblob)" />
+  <rect width="1200" height="200" fill="url(#fdots)" />
+  <rect x="56" y="0" width="1088" height="1" fill="url(#fline)" />
+
+  <text x="56" y="62" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="3" fill="#67E8F9">OPEN TO COLLABORATING</text>
+  <text x="54" y="122" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.8" fill="#FFFFFF">Let's build <tspan fill="url(#fg1)">something.</tspan></text>
+  <text x="56" y="164" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15" fill="#A1A1AA">Products, features, or a zero-to-one idea. If it's worth building, I'm in.</text>
+
+  <g filter="url(#fsoft)">
+    <rect x="924" y="78" width="220" height="56" rx="14" fill="url(#fg1)" />
+  </g>
+  <text x="1034" y="112" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#08090D">say hi  →</text>
+  <text x="1034" y="160" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#71717A">dhruvparmardp29@gmail.com</text>
+</svg>
